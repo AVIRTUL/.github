@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="AVIRTUL Interactive" width="100%">
+  <img src="banner-wide.gif" alt="AVIRTUL Interactive" width="100%">
 </p>
 
 <p align="center"><b>We make games worth getting good at.</b></p>
