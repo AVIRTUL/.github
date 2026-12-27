@@ -2,7 +2,9 @@
   <img src="banner-wide.gif" alt="AVIRTUL Interactive" width="100%">
 </p>
 
-<p align="center"><b>We make games worth getting good at.</b></p>
+<p align="center">
+  <img src="claim.png" alt="We make games worth getting good at." width="100%">
+</p>
 
 <p align="center">
   <a href="https://playventral.avirtul.com"><img src="card-ventral.png" alt="VENTRAL, a tactical 5v5 first-person shooter for PC" width="49%"></a>
