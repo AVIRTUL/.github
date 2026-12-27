@@ -20,11 +20,9 @@
 </p>
 
 <p align="center">
-  <a href="https://avirtul.com/news">News</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://avirtul.com/careers">Careers</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://avirtul.com/contact">Contact</a>
+  <a href="https://avirtul.com/news"><img src="link-news.png" alt="News" width="18%"></a>
+  <a href="https://avirtul.com/careers"><img src="link-careers.png" alt="Careers" width="18%"></a>
+  <a href="https://avirtul.com/contact"><img src="link-contact.png" alt="Contact" width="18%"></a>
 </p>
 
 <p align="center"><sub>&copy; 2026 AVIRTUL Interactive&trade;. All rights reserved.<br>VENTRAL, AVIRTUL and their respective logos are trademarks of AVIRTUL Interactive.</sub></p>
